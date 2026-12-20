@@ -1,3 +1,5 @@
+## FlashAttention-1: formula and step-by-step
+
 O = softmax(QKᵀ/√d) · V, with Q, K, V, O all N×d.
 
 FlashAttention computes this exactly, but never writes the N×N matrix to HBM. It does so with two ideas:
